@@ -1,0 +1,230 @@
+﻿@import url("https://fonts.googleapies.com.css2?family=Poppins:wght@400;500;600;700&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family:"Poppins",sans-serif;
+}
+body {
+    background:linear-gradient(-30deg,#33ccff,#808080,#ffccff,rgb(235,233,233));
+}
+.container{
+    display:flex;
+}
+.searchbox{
+    position:relative;
+}
+
+.searchbox input{
+    padding:8px 120px 8px 20px;
+    border:none;
+    outline:none;
+    border-radius:30px;
+    transition:.3s;
+}
+.searchbox input:focus {
+        padding: 8px 250px 8px 20px;
+
+ }
+nav{
+    position:relative;
+    top:0;
+    bottom:0;
+    height:100vh;
+    left:0;
+    background:linear-gradient(#808080,#fff,#ffccff);
+    width:280px;
+    overflow:hidden;
+    box-shadow:0 20px 35px rgba(0,0,0,0.1)
+}
+.logo{
+    text-align:center;
+    display:flex;
+    margin:10px 0 0 10px;
+}
+.logo img{
+    width:45px;
+    height:45px;
+    border-radius:50px;
+}
+.logo span{
+    font-weight:bold;
+    padding-left:15px;
+    font-size:18px;
+    text-transform:uppercase;
+}
+a{
+    position:relative;
+    color:#000000;
+    font-size:14px;
+    display:table;
+    width:280px;
+    padding:10px;
+}
+nav.fas{
+    position:relative;
+    width:70px;
+    height:40px;
+    top:14px;
+    font-size:20px;
+    text-align:center;
+}
+.nav-item{
+    position:relative;
+    top:12px;
+    margin-left:10px;
+}
+a:hover{
+    background:#ffccff;
+}
+.logout{
+    position:absolute;
+    bottom:0;
+}
+.navbuttons{
+    position:absolute;
+    left:12px;
+    width:265px;
+    top: 125px;
+    height: 214px;
+}
+.navbuttons button{
+    background: #ff6a00;
+    color: rgb(25,94,54);
+    padding:  20px;
+    border-radius: 10px;
+    margin-top: 20px;
+   margin-left:0px;
+    cursor: pointer;
+  width:100%;
+}
+/*Main section*/
+.main{
+    position:relative;
+    padding:20px;
+    width:100%
+}
+.main-top{
+    display:flex;
+    width:100%;
+}
+.main-top i{
+    position:absolute;
+    right:0;
+    margin:10px 30px;
+    color:rgba(110,109,109);
+   
+}
+.main-skills{
+    display:flex;
+    margin-top:20px;
+
+}
+.main-skills .card{
+    width:25%;
+    margin:10px;
+    background:#eee;
+    text-align:center;
+    border-radius:20px;
+    padding:10px;
+    box-shadow:0 20px 35px rgba(0,0,0,0.1);
+}
+.main-skills .card h3{
+    margin:10px;
+    text-transform:capitalize;
+}
+.main-skills .card p{
+    font-size:12px;
+
+}
+.main-skills .card button{
+    background:#ff6a00;
+    color:#fff;
+    padding:7px 15px;
+    border-radius:10px;
+    margin-top:12px;
+    cursor:pointer;
+}
+.searchbox button {
+    background: #ff6a00;
+    color: #fff;
+    padding: 7px 15px;
+    border-radius: 10px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+.searchbox button:hover{
+    background:rgba(223, 70, 15,0.856);
+}
+.main-skills .card button:hover{
+    background:rgba(223, 70, 15,0.856);
+}
+.main-skills .card i{
+    font-size:22px;
+    padding:10px;
+}
+/*Subjects*/
+.main-course{
+    margin-top:20px;
+    text-transform:capitalize;
+
+}
+.course-box{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    background:#808080;
+    border-radius:10px;
+    box-shadow:0 20px 35px rgba(0,0,0,0.1);
+}
+.course-box ul{
+    list-style:none;
+    display:flex;
+}
+.course-box ul li{
+    margin:10px;
+    color:gray;
+    cursor:pointer;
+}
+.course-box ul .active{
+    color:#000;
+    border-bottom:1px solid #000;
+}
+.course-box .course{
+    display:flex;
+
+}
+.box{
+    width:33%;
+    padding:10px;
+    margin:10px;
+    border-radius:10px;
+    background:rgb(235,233,233);
+    box-shadow:0 20px 35px rgba(0,0,0,0.1);
+}
+.box p{
+    font-size:12px;
+   margin-top:5px;
+}
+.box button{
+    background:#000;
+    color:#fff;
+    padding:7px 10px;
+    border-radius:10px;
+    margin-top:3rem;
+    cursor:pointer;
+}
+.box button:hover{
+    background:rgba(0,0,0,0.842);
+}
+.box i{
+    font-size:7rem;
+    float:right;
+    margin:-20px 20px 20px 0;
+}
+.soil erosion{
+    color:rgb(25,94,54)
+}

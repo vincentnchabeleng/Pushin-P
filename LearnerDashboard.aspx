@@ -27,6 +27,9 @@
                           <asp:Button Text="Subjects" CssClass="buttons" runat="server"  />
                       </div>
                       <div class="buttons">
+                          <asp:Button Text="Appointment" CssClass="buttons" runat="server"  />
+                      </div>
+                      <div class="buttons">
                           <asp:Button Text="Logout" CssClass="buttons" runat="server" OnClick="btnLogout_Click" />
                       </div>
                   </div> 

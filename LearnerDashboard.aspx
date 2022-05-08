@@ -16,7 +16,7 @@
                     <li><a href="#" class="logo">
                         <img src="logo.jpeg" alt="" />
                         <span class="nav-item">DashBoard</span>
-                        <h3>Welcome to Pushin P <asp:Label ID="lblUser" runat="server"></asp:Label></h3>
+                        
                         </a></li>
                     </ul>
                   <div class="navbuttons">
@@ -42,6 +42,7 @@
                     <form action="">
                         <input type="text" placeholder="Search" />
                         <button>Search</button>
+                        <h2><i>Welcome to Pushin P <asp:Label ID="lblUser" runat="server"></asp:Label></i></h2>
                         
                     </form>
                 </div>

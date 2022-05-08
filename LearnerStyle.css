@@ -17,6 +17,10 @@ body {
 .searchbox{
     position:relative;
 }
+.searchbox h2{
+    position:relative;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
 
 .searchbox input{
     padding:8px 120px 8px 20px;

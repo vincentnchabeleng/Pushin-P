@@ -11,7 +11,7 @@ namespace DAL
 {
     class DBHelper
     {
-        const string CONNECTION_STRING = "Server=localhost;Database=WebTrial;Integrated Security=true";
+        const string CONNECTION_STRING = "Data Source=SICT-SQL.mandela.ac.za;InitialCatalog=GRP18-Fringe;User ID=GRP18;Password=grp18-soit2022;Integrated Security=false";
 
         internal static DataTable ExecuteParameterizedSelectCommand(string commandName, CommandType cmdType, SqlParameter[] param)
         {

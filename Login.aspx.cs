@@ -35,7 +35,7 @@ namespace Pushin_P
             cmd.ExecuteNonQuery();
             conn.Close();
 
-            if (dt.Rows.Count>0)
+            if (dt.Rows.Count==1)
             {
                 string role = dt.Rows[0]["UserRole"].ToString();
                 if (role == "Learner")

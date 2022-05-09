@@ -11,27 +11,46 @@ namespace DAL
     public class UserDBAccess
     {
        
-        public User GetUserDetails(string UserName,string UserPassword)
+        public StudyMaterial GetStudyMaterial(string SubjectName)
         {
-            User user = null;
+            StudyMaterial study = null;
             SqlParameter[] parameters = new SqlParameter[]
-            {
-                new SqlParameter("@UserName", UserName),
-                new SqlParameter("@UserPassword", UserPassword)
+            {             
+                new SqlParameter("@SubjectName", SubjectName)
             };
-            using (DataTable table = DBHelper.ExecuteParameterizedSelectCommand("spUserLogin",
+            using (DataTable table = DBHelper.ExecuteParameterizedSelectCommand("spGetStudyMaterialBySubject",
                 CommandType.StoredProcedure, parameters))
             {
-                if (table.Rows.Count == 1)
+                if (table.Rows.Count >0)
                 {
                     DataRow row = table.Rows[0];
-                    user= new User();
-                    user.UserName = row["UserName"].ToString();
-                    user.UserPassword = row["UserPassword"].ToString();
+                    study= new StudyMaterial();
+                    study.SubjectName = row["SubjectName"].ToString();
+                    study.Content = row["Content"].ToString();
               
                 }
             }
-            return user;
+            return study;
+        }
+        public List<StudyMaterial> GetMaterials()
+        {
+            List<StudyMaterial> materialsList = null;
+            using(DataTable table = DBHelper.ExecuteSelectCommand("spGetAllMaterial", CommandType.StoredProcedure))
+            {
+                if (table.Rows.Count > 0)
+                {
+                    materialsList = new List<StudyMaterial>();
+                    foreach(DataRow row in table.Rows)
+                    {
+                        StudyMaterial sm = new StudyMaterial();
+                        sm.MaterialID= Convert.ToInt32(row["MaterialID"]);
+                        sm.SubjectName = row["SubjectName"].ToString();
+                        sm.Content = row["Content"].ToString();
+                        materialsList.Add(sm);
+                    }
+                }
+            }
+            return materialsList;
         }
     }
 }

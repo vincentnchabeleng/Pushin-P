@@ -12,9 +12,13 @@ namespace BLL
 
         UserDBAccess userDB = null;
 
-        public  User GetUserDetails(string UserName, string UserPassword)
+        public  StudyMaterial GetStudyMaterial(string SubjectName)
         {
-            return userDB.GetUserDetails(UserName,UserPassword);
+            return userDB.GetStudyMaterial(SubjectName);
+        }
+        public List<StudyMaterial> GetMaterials()
+        {
+            return userDB.GetMaterials();
         }
         
     }

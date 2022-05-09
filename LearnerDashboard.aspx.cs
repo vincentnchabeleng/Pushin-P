@@ -4,25 +4,22 @@ using System.Linq;
 using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
+using BLL;
+using DAL;
 
 namespace Pushin_P
 {
     public partial class LearnerDashboard : System.Web.UI.Page
     {
+        UserHandler userHandler = null;
         protected void Page_Load(object sender, EventArgs e)
         {
-            if (IsPostBack == true)
+            userHandler = new UserHandler();
+            if (IsPostBack == false)
             {
-                Response.Redirect("Login.aspx");
+                BindData();
             }
-            if(Session["id"] != null)
-            {
-                lblUser.Text = Session["id"].ToString();
-            }
-            else
-            {
-                Response.Redirect("Login.aspx");
-            }
+
         }
 
         protected void btnLogout_Click(object sender, EventArgs e)
@@ -30,6 +27,12 @@ namespace Pushin_P
             Response.Redirect("Login.aspx");
             Session.RemoveAll();
             Session.Abandon();
+        }
+        private void BindData()
+        {
+            List<StudyMaterial> materialsList = userHandler.GetMaterials();
+            gvStudyMaterial.DataSource = materialsList;
+            gvStudyMaterial.DataBind();
         }
     }
 }

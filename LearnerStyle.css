@@ -6,10 +6,10 @@
     border: none;
     text-decoration: none;
     box-sizing: border-box;
-    font-family:"Poppins",sans-serif;
+    
 }
 body {
-    background:linear-gradient(-30deg,#33ccff,#808080,#ffccff,rgb(235,233,233));
+    background:white;
 }
 .container{
     display:flex;
@@ -24,7 +24,7 @@ body {
 
 .searchbox input{
     padding:8px 120px 8px 20px;
-    border:none;
+    border: solid;
     outline:none;
     border-radius:30px;
     transition:.3s;
@@ -39,7 +39,7 @@ nav{
     bottom:0;
     height:100vh;
     left:0;
-    background:linear-gradient(#808080,#fff,#ffccff);
+    background:gray;
     width:280px;
     overflow:hidden;
     box-shadow:0 20px 35px rgba(0,0,0,0.1)

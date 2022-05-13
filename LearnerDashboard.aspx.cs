@@ -31,8 +31,8 @@ namespace Pushin_P
         private void BindData()
         {
             List<StudyMaterial> materialsList = userHandler.GetMaterials();
-            gvStudyMaterial.DataSource = materialsList;
-            gvStudyMaterial.DataBind();
+           // gvStudyMaterial.DataSource = materialsList;
+          //  gvStudyMaterial.DataBind();
         }
 
         protected void Unnamed5_Click(object sender, EventArgs e)

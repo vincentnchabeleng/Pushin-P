@@ -14,48 +14,15 @@
 </head>
 <body>
     <form id="form1" runat="server">
-        <div class="container">
-            <nav>
-                
-                <ul>
-                    <li><a href="#" class="logo">
-                        <img src="logo.jpeg" alt="" />
-                        <span class="nav-item">Pushin P</span>
-                        <asp:Label ID="lblUser" runat="server"></asp:Label>
-                        
-                        </a></li>
-                    </ul>
-                  <div class="navbuttons">
-                      <div class="buttons">
-                          <asp:Button Text="Home" CssClass="buttons" runat="server"  />
-                      </div>
-                      <div class="buttons">
-                          <asp:Button Text="Subjects" CssClass="buttons" runat="server"  />
-                      </div>
-                      <div class="buttons">
-                          <asp:Button Text="Appointment" CssClass="buttons" runat="server"  />
-                      </div>
-                      <div class="buttons">
-                          <asp:Button Text="Logout" CssClass="buttons" runat="server" OnClick="btnLogout_Click" />
-                      </div>
-                  </div> 
-            </nav>
-            <section class="main">
-                <div class="subject">
-                    <form action="">
-                        <h2>SUBJECTS</h2>
-                        <hr />
-                        <div class="grid container">
-                            <div class="grid-item">Mathematics</div>
-                            <div class="grid-item">History</div>
-                            <div class="grid-item">English HL</div>
-                            <div class="grid-item">Xhosa</div>
-                            <div class="grid-item">Xhosa</div>
-                            <div class="grid-item">Xhosa</div>
-                        </div>
-                    </form>
-                </div>
-            </section>
+          <div class="topnav">
+            <a class="active" href="LearnerDashboard.aspx">Home<i class="fa-solid fa-house-user"></i></a>
+            <a href="LearnerSubjects.aspx">Subjects<i class="fa-solid fa-book-open" ></i></a>
+            <a href="LearnerNews.aspx">News<i class="fa-solid fa-newspaper"></i></a>
+            <a href="LearnerAppointments.aspx">Appointments<i class="fa-solid fa-calendar-check"></i></a>
+            <a href="">Tests<i class="fa-solid fa-pen"></i></a> 
+            <a href="Login.aspx">Logout <i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+            <asp:Label ID="lblUser" runat="server"></asp:Label>
+        </div>
     </form>
 </body>
 </html>

@@ -73,14 +73,24 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="LearnerAppointments.aspx" />
     <Content Include="LearnerDashboard.aspx" />
+    <Content Include="LearnerNews.aspx" />
     <Content Include="LearnerStyle.css" />
     <Content Include="LearnerSubjects.aspx" />
+    <Content Include="LearnerTests.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="style.css" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="LearnerAppointments.aspx.cs">
+      <DependentUpon>LearnerAppointments.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LearnerAppointments.aspx.designer.cs">
+      <DependentUpon>LearnerAppointments.aspx</DependentUpon>
+    </Compile>
     <Compile Include="LearnerDashboard.aspx.cs">
       <DependentUpon>LearnerDashboard.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -88,12 +98,26 @@
     <Compile Include="LearnerDashboard.aspx.designer.cs">
       <DependentUpon>LearnerDashboard.aspx</DependentUpon>
     </Compile>
+    <Compile Include="LearnerNews.aspx.cs">
+      <DependentUpon>LearnerNews.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LearnerNews.aspx.designer.cs">
+      <DependentUpon>LearnerNews.aspx</DependentUpon>
+    </Compile>
     <Compile Include="LearnerSubjects.aspx.cs">
       <DependentUpon>LearnerSubjects.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="LearnerSubjects.aspx.designer.cs">
       <DependentUpon>LearnerSubjects.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LearnerTests.aspx.cs">
+      <DependentUpon>LearnerTests.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LearnerTests.aspx.designer.cs">
+      <DependentUpon>LearnerTests.aspx</DependentUpon>
     </Compile>
     <Compile Include="Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>

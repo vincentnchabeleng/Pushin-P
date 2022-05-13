@@ -34,5 +34,10 @@ namespace Pushin_P
             gvStudyMaterial.DataSource = materialsList;
             gvStudyMaterial.DataBind();
         }
+
+        protected void Unnamed5_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -1,9 +1,11 @@
 ﻿@import url("https://fonts.googleapies.com.css2?family=Poppins:wght@400;500;600;700&display=swap");
 * {
-    margin: 0;
+    border-style: none;
+    border-color: inherit;
+    border-width: medium;
+    margin: 0 0 0 8px;
     padding: 0;
     outline: none;
-    border: none;
     text-decoration: none;
     box-sizing: border-box;
     
@@ -13,6 +15,7 @@ body {
 }
 .container{
     display:flex;
+    
 }
 .searchbox{
     position:relative;
@@ -38,7 +41,7 @@ nav{
     top:0;
     bottom:0;
     height:100vh;
-    left:0;
+    left:-37px;
     background:gray;
     width:280px;
     overflow:hidden;
@@ -48,6 +51,8 @@ nav{
     text-align:center;
     display:flex;
     margin:10px 0 0 10px;
+    top: -2px;
+    left: -15px;
 }
 .logo img{
     width:45px;
@@ -152,6 +157,15 @@ a:hover{
     margin-top:12px;
     cursor:pointer;
 }
+.subject hr {
+    display: block;
+    border:solid;
+}
+.grid container grid-item{
+    display:inline-grid;
+    border:solid;
+    position:absolute;
+}
 .searchbox button {
     background: #ff6a00;
     color: #fff;
@@ -176,8 +190,8 @@ a:hover{
     text-transform:capitalize;
 
 }
-.course-box{
-    width:100%;
+.grid-item{
+    width:50%;
     padding:10px;
     margin-top:10px;
     background:#808080;
@@ -220,15 +234,4 @@ a:hover{
     border-radius:10px;
     margin-top:3rem;
     cursor:pointer;
-}
-.box button:hover{
-    background:rgba(0,0,0,0.842);
-}
-.box i{
-    font-size:7rem;
-    float:right;
-    margin:-20px 20px 20px 0;
-}
-.soil erosion{
-    color:rgb(25,94,54)
 }

@@ -32,10 +32,11 @@ namespace DAL
             }
             return study;
         }
+
         public List<StudyMaterial> GetMaterials()
         {
             List<StudyMaterial> materialsList = null;
-            using(DataTable table = DBHelper.ExecuteSelectCommand("spGetAllMaterial", CommandType.StoredProcedure))
+            using(DataTable table = DBHelper.ExecuteSelectCommand("spGetMaterial", CommandType.StoredProcedure))
             {
                 if (table.Rows.Count > 0)
                 {

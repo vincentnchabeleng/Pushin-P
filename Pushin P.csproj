@@ -75,6 +75,7 @@
   <ItemGroup>
     <Content Include="LearnerDashboard.aspx" />
     <Content Include="LearnerStyle.css" />
+    <Content Include="LearnerSubjects.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="style.css" />
     <Content Include="Web.config" />
@@ -86,6 +87,13 @@
     </Compile>
     <Compile Include="LearnerDashboard.aspx.designer.cs">
       <DependentUpon>LearnerDashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LearnerSubjects.aspx.cs">
+      <DependentUpon>LearnerSubjects.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LearnerSubjects.aspx.designer.cs">
+      <DependentUpon>LearnerSubjects.aspx</DependentUpon>
     </Compile>
     <Compile Include="Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>

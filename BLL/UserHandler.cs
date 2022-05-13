@@ -10,7 +10,7 @@ namespace BLL
     public class UserHandler
     {
 
-        UserDBAccess userDB = null;
+        UserDBAccess userDB = new UserDBAccess();
 
         public  StudyMaterial GetStudyMaterial(string SubjectName)
         {

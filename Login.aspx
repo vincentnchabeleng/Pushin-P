@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Login.aspx.cs" Inherits="Pushin_P.Login" %>
+﻿ <%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Login.aspx.cs" Inherits="Pushin_P.Login" %>
 
 <!DOCTYPE html>
 
@@ -16,7 +16,7 @@
             <asp:TextBox ID="txtEmail" runat="server" CssClass="txtUsername" placeholder="Enter Username" />
            
             <asp:Label Text="Password" CssClass="lblPassword" runat="server" />
-            <asp:TextBox ID="txtPassword" runat="server" CssClass="txtPassword" placeholder="Enter Password"  input="password"/>
+            <asp:TextBox ID="txtPassword" runat="server" CssClass="txtPassword" placeholder="Enter Password"  input type="password"/>
             <asp:Button Text="Sign In" CssClass="btnSubmit" runat="server" OnClick="Unnamed5_Click" />
             <asp:Literal ID="LitMsg" runat="server"/>
            

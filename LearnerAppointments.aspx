@@ -19,9 +19,16 @@
             <a href="LearnerSubjects.aspx">Subjects<i class="fa-solid fa-book-open" ></i></a>
             <a href="LearnerNews.aspx">News<i class="fa-solid fa-newspaper"></i></a>
             <a href="LearnerAppointments.aspx">Appointments<i class="fa-solid fa-calendar-check"></i></a>
-            <a href="">Tests<i class="fa-solid fa-pen"></i></a> 
+            <a href="#">Tests<i class="fa-solid fa-pen"></i></a> 
             <a href="Login.aspx">Logout <i class="fa-solid fa-arrow-right-from-bracket"></i></a>
             <asp:Label ID="lblUser" runat="server"></asp:Label>
+        </div>
+        <p></p>
+        <p></p>
+        <div class="date">
+            <input type="datetime-local"/>
+            <asp:DropDownList ID="cmbTeacher" runat="server" ></asp:DropDownList>
+            
         </div>
     </form>
 </body>

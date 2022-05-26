@@ -73,6 +73,11 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Images\feedback .png" />
+    <Content Include="Images\assessment guide.png" />
+    <Content Include="Images\upload proof.png" />
+    <Content Include="Images\report.png" />
+    <Content Include="Images\notification.png" />
     <Content Include="LearnerAppointments.aspx" />
     <Content Include="LearnerDashboard.aspx" />
     <Content Include="LearnerNews.aspx" />
@@ -80,6 +85,7 @@
     <Content Include="LearnerSubjects.aspx" />
     <Content Include="LearnerTests.aspx" />
     <Content Include="Login.aspx" />
+    <Content Include="ParentDashboard.aspx" />
     <Content Include="style.css" />
     <Content Include="Web.config" />
   </ItemGroup>
@@ -126,6 +132,13 @@
     <Compile Include="Login.aspx.designer.cs">
       <DependentUpon>Login.aspx</DependentUpon>
     </Compile>
+    <Compile Include="ParentDashboard.aspx.cs">
+      <DependentUpon>ParentDashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ParentDashboard.aspx.designer.cs">
+      <DependentUpon>ParentDashboard.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
@@ -137,6 +150,7 @@
       <DependentUpon>Web.config</DependentUpon>
     </None>
   </ItemGroup>
+  <ItemGroup />
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
     <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>

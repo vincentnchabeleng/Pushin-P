@@ -37,6 +37,7 @@ namespace Pushin_P
 
             if (dt.Rows.Count>0)
             {
+
                     Session["id"] = txtEmail.Text;
                     Response.Redirect("LearnerDashboard.aspx");
                     Session.RemoveAll();

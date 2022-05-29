@@ -13,5 +13,10 @@ namespace Pushin_P
         {
 
         }
+
+        protected void ImageButton6_Click(object sender, ImageClickEventArgs e)
+        {
+            Response.Redirect("LearnerDetails.aspx");
+        }
     }
 }

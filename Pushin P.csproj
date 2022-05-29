@@ -70,13 +70,14 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Images\feedback .png" />
     <Content Include="Images\assessment guide.png" />
+    <Content Include="Images\feedback.png" />
     <Content Include="Images\upload proof.png" />
     <Content Include="Images\report.png" />
     <Content Include="Images\notification.png" />
     <Content Include="LearnerAppointments.aspx" />
     <Content Include="LearnerDashboard.aspx" />
+    <Content Include="LearnerDetails.aspx" />
     <Content Include="LearnerNews.aspx" />
     <Content Include="LearnerStyle.css" />
     <Content Include="LearnerSubjects.aspx" />
@@ -100,6 +101,13 @@
     </Compile>
     <Compile Include="LearnerDashboard.aspx.designer.cs">
       <DependentUpon>LearnerDashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LearnerDetails.aspx.cs">
+      <DependentUpon>LearnerDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LearnerDetails.aspx.designer.cs">
+      <DependentUpon>LearnerDetails.aspx</DependentUpon>
     </Compile>
     <Compile Include="LearnerNews.aspx.cs">
       <DependentUpon>LearnerNews.aspx</DependentUpon>

@@ -73,7 +73,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="HODDashboard.aspx" />
     <Content Include="LearnerAppointments.aspx" />
     <Content Include="LearnerDashboard.aspx" />
     <Content Include="LearnerNews.aspx" />
@@ -85,13 +84,6 @@
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="HODDashboard.aspx.cs">
-      <DependentUpon>HODDashboard.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="HODDashboard.aspx.designer.cs">
-      <DependentUpon>HODDashboard.aspx</DependentUpon>
-    </Compile>
     <Compile Include="LearnerAppointments.aspx.cs">
       <DependentUpon>LearnerAppointments.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>

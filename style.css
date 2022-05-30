@@ -10,12 +10,11 @@
     top:50%;
     left:50%;
     transform:translate(-50%, -50%);
-    width:350px;
+    width:388px;
     height:420px;
     padding:80px 40px;
     box-sizing:border-box;
-    background:rgba(0,0,0,0.5);
-}
+    }
 .user{
     width:100px;
     height:100px;

@@ -35,5 +35,7 @@ namespace BLL
         {
             return registerDB.DeleteRegister(registerID);
         }
+
+      
     }
 }

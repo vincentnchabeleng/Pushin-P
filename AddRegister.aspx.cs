@@ -23,7 +23,22 @@ namespace Pushin_P
 
         protected void btnYes_Click(object sender, EventArgs e)
         {
-           
+            Register register = new Register();
+            register.Name = txtName.Text;
+            register.Surname = txtName.Text;
+            register.IDNumber = txtIDNumber.Text;
+            register.EmailAddress = txtEmailAddress.Text;
+            register.Gender = txtGender.Text;
+            register.ResidentialAddress = txtResidentialAddress.Text;
+            register.PhoneNumber = txtPhoneNumber.Text;
+            register.Password = txtPhoneNumber.Text;
+            register.UserRole = txtUserRole.Text;
+
+            RegisterHandler handler = new RegisterHandler();
+            if (handler.AddNewRegister(register) == true)
+            {
+                Response.Redirect("Register.aspx");
+            }
         }
     }
 }

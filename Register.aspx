@@ -110,7 +110,10 @@
         <asp:Button ID="btnAddRegister" runat="server" Text="Add New Register" OnClick="btnAddRegister_Click" Width="167px" /><br />
         <br /><asp:Button ID="btnLogin" runat="server" Text="Login" OnClick="btnLogin_Click"  />
         <br />
-        <asp:Label ID="lblResult" runat="server" Text="" />
+        
+
+        <asp:Label ID="lblResuls" runat="server" Text=""></asp:Label>
+        
 
         <div>
         </div>

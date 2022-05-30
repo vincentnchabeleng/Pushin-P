@@ -9,9 +9,11 @@
 <body>
     <form id="form1" runat="server">
         <div>
+            <p style="margin-left: 520px">
             <strong align="center">Register<br />
         </strong>
             <br />
+            </p>
             <table align="center" style="width:320px">
                 <tr>
                     <td>Name</td>

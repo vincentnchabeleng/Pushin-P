@@ -11,9 +11,19 @@ namespace Pushin_P
 {
     public partial class Register : System.Web.UI.Page
     {
+        RegisterHandler registerHandler=null;
         protected void Page_Load(object sender, EventArgs e)
         {
+            registerHandler = new RegisterHandler();
+            if(IsPostBack==false)
+            {
+                BindData();
+            }
+        }
 
+        private void BindData()
+        {
+            
         }
 
         protected void gvShippersData_SelectedIndexChanged(object sender, EventArgs e)

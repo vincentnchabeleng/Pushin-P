@@ -18,5 +18,20 @@ namespace Pushin_P
         {
             Response.Redirect("LearnerDetails.aspx");
         }
+
+        protected void LinkButton1_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("LearnerDetails.aspx");
+        }
+
+        protected void ImageButton2_Click(object sender, ImageClickEventArgs e)
+        {
+            Response.Redirect("learnerDetails.aspx");
+        }
+
+        protected void LinkButton2_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("learnerDetails.aspx");
+        }
     }
 }

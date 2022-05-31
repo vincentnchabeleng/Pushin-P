@@ -70,6 +70,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="AddRegister.aspx" />
     <Content Include="Images\assessment guide.png" />
     <Content Include="Images\feedback.png" />
     <Content Include="Images\upload proof.png" />
@@ -84,10 +85,18 @@
     <Content Include="LearnerTests.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="ParentDashboard.aspx" />
+    <Content Include="Register.aspx" />
     <Content Include="style.css" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AddRegister.aspx.cs">
+      <DependentUpon>AddRegister.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddRegister.aspx.designer.cs">
+      <DependentUpon>AddRegister.aspx</DependentUpon>
+    </Compile>
     <Compile Include="LearnerAppointments.aspx.cs">
       <DependentUpon>LearnerAppointments.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -145,6 +154,13 @@
       <DependentUpon>ParentDashboard.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />

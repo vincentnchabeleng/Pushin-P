@@ -14,14 +14,15 @@
         </div>
         <asp:ImageButton ID="ImageButton6" runat="server" Height="138px" ImageUrl="~/Images/feedback.png" Width="172px" OnClick="ImageButton6_Click" OnClientClick="return confirm('You are about to submit this page')" />
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <asp:ImageButton ID="ImageButton2" runat="server" Height="138px" ImageUrl="~/Images/notification.png" Width="172px" OnClientClick="return confirm('You are about to submit this page')" />
+        <asp:ImageButton ID="ImageButton2" runat="server" Height="138px" ImageUrl="~/Images/notification.png" Width="172px" OnClientClick="return confirm('You are about to submit this page')" OnClick="ImageButton2_Click" />
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         <asp:ImageButton ID="ImageButton3" runat="server" Height="138px" ImageUrl="~/Images/report.png" Width="172px" OnClientClick="return confirm('You are about to submit this page')" />
+        &nbsp;&nbsp;&nbsp;
         <br />
 &nbsp;
-        <asp:LinkButton ID="LinkButton1" runat="server" OnClientClick="return confirm('You are about to submit this page')">Receive Feedback</asp:LinkButton>
+        <asp:LinkButton ID="LinkButton1" runat="server" OnClientClick="return confirm('You are about to submit this page')" OnClick="LinkButton1_Click">Receive Feedback</asp:LinkButton>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <asp:LinkButton ID="LinkButton2" runat="server" OnClientClick="return confirm('You are about to submit this page')">Get Anouncements</asp:LinkButton>
+        <asp:LinkButton ID="LinkButton2" runat="server" OnClientClick="return confirm('You are about to submit this page')" OnClick="LinkButton2_Click">Get Anouncements</asp:LinkButton>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         <asp:LinkButton ID="LinkButton3" runat="server" OnClientClick="return confirm('You are about to submit this page')">Get Learner&#39;s Report</asp:LinkButton>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;

@@ -27,7 +27,7 @@ namespace Pushin_P
         protected void Page_Load(object sender, EventArgs e)
         {
             registerHandler = new RegisterHandler();
-            if(IsPostBack==false)
+           /* if(IsPostBack==false)
             {
                 BindData();
             }
@@ -37,7 +37,7 @@ namespace Pushin_P
         {
           List<DAL.Register> regList=registerHandler.GetRegisterList();
             gvRegisterData.DataSource = regList;
-            gvRegisterData.DataBind();
+            gvRegisterData.DataBind();*/
 
         }
 
@@ -64,13 +64,13 @@ namespace Pushin_P
         protected void gvRegisterData_RowEditing(object sender, GridViewEditEventArgs e)
         {
             gvRegisterData.EditIndex = e.NewEditIndex;
-            BindData();
+            /*BindData();*/
         }
 
         protected void gvRegisterData_RowCancelingEdit(object sender, GridViewCancelEditEventArgs e)
         {
             gvRegisterData.EditIndex = -1;
-            BindData();
+            /*BindData();*/
         }
 
         protected void gvRegisterData_RowUpdating(object sender, GridViewUpdateEventArgs e)
@@ -88,7 +88,7 @@ namespace Pushin_P
 
             if( lblID !=null && txtName !=null && txtSurname !=null && txtIDNumber !=null && txtEmailAddress !=null && txtGender !=null && txtResidentialAddress !=null && txtPhoneNumber !=null && txtPassword !=null && txtUserRole !=null)
             {
-                Register register = new Register();
+               /* Register register = new Register();
                 register.RegisterID = Convert.ToInt32(lblID.Text.Trim());
                 register.Name = txtName.Text;
                 register.Surname = txtSurname.Text;
@@ -109,7 +109,7 @@ namespace Pushin_P
                     lblResuls.Text = "Failed to Update Record";
                 }
                 gvRegisterData.EditIndex = -1;
-                BindData();
+                BindData();*/
             }
         }
     }

@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="LearnerSubjects.aspx.cs" Inherits="Pushin_P.LearnerSubjects" %>
+﻿< %@ Page Language="C#" AutoEventWireup="true" CodeBehind="LearnerSubjects.aspx.cs" Inherits="Pushin_P.LearnerSubjects" %>
 
 <!DOCTYPE html>
 

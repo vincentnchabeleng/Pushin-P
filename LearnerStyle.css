@@ -75,6 +75,7 @@ main .sub {
   width:100%;
   left:-15px;
   right:-15px;
+  margin-bottom:0px
   
 }
 .topnav a{
@@ -128,4 +129,48 @@ main .sub {
 .date{
     position:relative;
     top:50px;
+}
+.news{
+     width:100%;
+     overflow:hidden;
+     
+}
+#section1{
+    height:700px;
+    background:pink;
+    display:inline-block;
+    width:100%;
+}
+#section2 {
+    height: 700px;
+    background: red;
+    display: inline-block;
+    width: 100%;
+}
+#section3 {
+    height: 700px;
+    background: yellow;
+    display: inline-block;
+    width: 100%;
+}
+#section4 {
+    height: 700px;
+    background: blue;
+    display: inline-block;
+    width: 100%;
+}
+.ul{
+    padding:0;
+    margin:0;
+    list-style:none;
+}
+.li{
+    float:left;
+}
+.a{
+    padding:20px;
+    width:100px;
+    display:block;
+    text-decoration:none;
+    font-weight:bold;
 }

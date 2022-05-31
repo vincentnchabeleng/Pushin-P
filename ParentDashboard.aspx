@@ -17,6 +17,7 @@
         <asp:ImageButton ID="ImageButton2" runat="server" Height="138px" ImageUrl="~/Images/notification.png" Width="172px" OnClientClick="return confirm('You are about to submit this page')" OnClick="ImageButton2_Click" />
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         <asp:ImageButton ID="ImageButton3" runat="server" Height="138px" ImageUrl="~/Images/report.png" Width="172px" OnClientClick="return confirm('You are about to submit this page')" />
+        &nbsp;&nbsp;&nbsp;
         <br />
 &nbsp;
         <asp:LinkButton ID="LinkButton1" runat="server" OnClientClick="return confirm('You are about to submit this page')" OnClick="LinkButton1_Click">Receive Feedback</asp:LinkButton>

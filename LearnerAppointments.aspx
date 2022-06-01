@@ -27,8 +27,9 @@
         <p></p>
         <div class="date">
             <input type="datetime-local"/>
-            <asp:DropDownList ID="cmbTeacher" runat="server" ></asp:DropDownList>
-            
+        </div>
+        <div class="comment">
+            <input type="text" placeholder="Enter reason for appointment" />
         </div>
     </form>
 </body>

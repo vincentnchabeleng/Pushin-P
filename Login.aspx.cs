@@ -18,6 +18,7 @@ namespace Pushin_P
         protected void Page_Load(object sender, EventArgs e)
         {
             
+         
 
         }
       
@@ -41,7 +42,7 @@ namespace Pushin_P
                             Password = dt.Rows[i]["UserPassword"].ToString();
                             RoleDescription = dt.Rows[i]["RoleDescription"].ToString();
 
-                            if(User==txtEmail.Text && Password == txtPassword.Text)
+                            if(User== txtEmail.Text && Password == txtPassword.Text)
                             {
                                 Session["UserName"] = User;
                                 if (dt.Rows[i]["RoleDescription"].ToString() == "1")
@@ -56,7 +57,7 @@ namespace Pushin_P
                                     Response.Redirect("ParentDashboard.aspx");
                                 else
                                 {
-                                    LitMsg.Text = "Access Denied....";
+                                    lblError.Text = "Access Denied....";
                                 }
                             }
                         }

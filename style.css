@@ -1,9 +1,9 @@
-﻿body {
+﻿.body {
     margin: 0;
     padding: 0;
-    background-color:#5adbf2;
+    background: url(logbackground.jpg) no-repeat;
     background-size: cover;
-    font-family: 'Comic Sans MS';
+    font-family: Tahoma;
 }
 .loginbox{
     position:absolute;
@@ -11,10 +11,16 @@
     left:50%;
     transform:translate(-50%, -50%);
     width:388px;
-    height:420px;
+    height:480px;
     padding:80px 40px;
     box-sizing:border-box;
+    background-color:lightslategray;
+    
     }
+.loginbox name{
+    visibility:hidden;
+    color:red;
+}
 .user{
     width:100px;
     height:100px;
@@ -32,14 +38,14 @@
 }
 .lblUsername, .lblPassword{
     font-weight:bold;
-    color:white;
+    color: lavenderblush;
    
 
 
 }
 .txtUsername, .txtPassword, .btnSubmit{
     width:100%;
-    margin-bottom:20px;
+    margin-bottom:10px;
    
 }
 .txtUsername, .txtPassword{
@@ -53,7 +59,7 @@
 
 }
 ::placeholder{
-    color:red;
+    color:dimgray;
 }
 .btnSubmit{
     border:none;
@@ -65,8 +71,25 @@
     cursor:pointer;
     border-radius:20px;
     transition:.3s ease-in-out;
+    margin-top:30px;
 }
 .btnSubmit:hover{
     background-color:yellow;
     
+}
+.loginbox #email_error, .loginbox #password_error{
+    margin-top:5px;
+    width:320px;
+    font-size:18px;
+    color:red;
+    background:rgba(255,0,0,0.1);
+    text-align:center;
+    padding:5px 8px;
+    border-radius:3px;
+    border:1px solid #EF9A9A;
+    display:none;
+    
+}
+.LitMsg{
+    color:red;
 }

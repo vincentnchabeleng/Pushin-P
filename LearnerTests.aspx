@@ -23,6 +23,17 @@
             <a href="Login.aspx">Logout <i class="fa-solid fa-arrow-right-from-bracket"></i></a>
             <asp:Label ID="lblUser" runat="server"></asp:Label>
         </div>
+        <section class="test">
+            <ul>
+                <br />
+                <br />
+                <li><a href="#">Mathematic Paper 2</a></li>
+                <li><a href="#">Mathematic Paper 3</a></li>
+                <li><a href="#">Mathematic Paper 1</a></li>
+                <li><a href="#">Geography</a></li>
+                <li><a href="#">History Quiz</a></li>
+            </ul>
+        </section>
         
     </form>
 </body>

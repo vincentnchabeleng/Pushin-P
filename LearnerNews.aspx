@@ -25,8 +25,8 @@
              <p>&nbsp;</p>
              
         </div>
-        
-        <div class="news">
+       <section class="=main">
+           <div class="news">
             <ul>
                 <li><a href="#section1">Sports</a></li>
                 <li><a href="#section2">Academics</a></li>
@@ -47,6 +47,8 @@
         <div id="section4">
             <h1>This is the Support News Section..</h1>
         </div>
+       </section>
+        <%--  --%>
 
     </form>
 </body>

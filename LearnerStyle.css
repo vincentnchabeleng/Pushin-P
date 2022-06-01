@@ -129,23 +129,29 @@ main .sub {
 .date{
     position:relative;
     top:50px;
+    left:50px;
 }
 .news{
      width:100%;
      overflow:hidden;
      
 }
+.comment{
+
+}
 #section1{
     height:700px;
     background:pink;
     display:inline-block;
     width:100%;
+    
 }
 #section2 {
     height: 700px;
     background: red;
     display: inline-block;
     width: 100%;
+    margin-left:0;
 }
 #section3 {
     height: 700px;
@@ -157,7 +163,7 @@ main .sub {
     height: 700px;
     background: blue;
     display: inline-block;
-    width: 100%;
+    width: 120%;
 }
 .ul{
     padding:0;
@@ -167,7 +173,7 @@ main .sub {
 .li{
     float:left;
 }
-.a{
+,.news .a{
     padding:20px;
     width:100px;
     display:block;

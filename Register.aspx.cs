@@ -89,7 +89,7 @@ namespace Pushin_P
             if( lblID !=null && txtName !=null && txtSurname !=null && txtIDNumber !=null && txtEmailAddress !=null && txtGender !=null && txtResidentialAddress !=null && txtPhoneNumber !=null && txtPassword !=null && txtUserRole !=null)
             {
                 Register register = new Register();
-                register.RegisterID = Convert.ToInt32(lblID.Text.Trim());
+               // register.RegisterID = Convert.ToInt32(lblID.Text.Trim());
                 register.Name = txtName.Text;
                 register.Surname = txtSurname.Text;
                 register.IDNumber = txtIDNumber.Text;
@@ -100,7 +100,7 @@ namespace Pushin_P
                 register.Password = txtPassword.Text;
                 register.UserRole = txtUserRole.Text;
 
-                if(registerHandler.UpdateRegister(register)==true)
+                /*if(registerHandler.UpdateRegister(register)==true)
                 {
                     lblResuls.Text = "Record Updated successfully!";
                 }
@@ -109,7 +109,7 @@ namespace Pushin_P
                     lblResuls.Text = "Failed to Update Record";
                 }
                 gvRegisterData.EditIndex = -1;
-                BindData();
+                BindData();*/
             }
         }
     }

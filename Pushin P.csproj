@@ -87,6 +87,7 @@
     <Content Include="ParentDashboard.aspx" />
     <Content Include="Register.aspx" />
     <Content Include="style.css" />
+    <Content Include="validation.js" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>

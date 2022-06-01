@@ -22,7 +22,8 @@ namespace Pushin_P
             //string mainconn = ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
             SqlConnection con = new SqlConnection("Data Source=SICT-SQL.mandela.ac.za;Initial Catalog=GRP18-Fringe;User ID=GRP18;Password=grp18-soit2022;Integrated Security=false;");
              con.Open();
-            SqlCommand cmd = new SqlCommand("Insert intp tblRegister" + "(Name,Surname,IDNumber,EmailAddress,Gender,ResidentialAddress,PhoneNumber,Password,UserRole) values (@Name,@Surname,@IDNumber,@EmailAddress,@Gender,@ResidentialAddress,@PhoneNumber,@Password,@UserRole)",con);
+            SqlCommand cmd = new SqlCommand("Insert into tblRegister" + "(Name,Surname,IDNumber,EmailAddress,Gender,ResidentialAddress,PhoneNumber,Password,UserRole) values (@Name,@Surname,@IDNumber,@EmailAddress,@Gender,@ResidentialAddress,@PhoneNumber,@Password,@UserRole)",con);
+           
             cmd.Parameters.AddWithValue("@Name", txtName.Text);
             cmd.Parameters.AddWithValue("@Surname", txtSurname.Text);
             cmd.Parameters.AddWithValue("@IDNumber", txtIDNumber.Text);

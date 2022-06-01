@@ -88,6 +88,7 @@
     <Content Include="ParentDashboard.aspx" />
     <Content Include="PrincipalDashboard.aspx" />
     <Content Include="Register.aspx" />
+    <Content Include="RegisterValidation.js" />
     <Content Include="style.css" />
     <Content Include="TeacherDashboard.aspx" />
     <Content Include="validation.js" />

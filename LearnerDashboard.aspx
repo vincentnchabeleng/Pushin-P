@@ -11,6 +11,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300&family=Raleway:wght@200&family=Roboto:wght@100&display=swap" rel="stylesheet">
 </head>
+    <style>
+         body{
+              background-image:linear-gradient(to top, #30cfd0 0%, #330867 100%);
+         }
+     </style>
 <body> 
     <form id="form1" runat="server">
         <div class="topnav">

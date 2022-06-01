@@ -9,6 +9,11 @@
     
    <script src="validation.js" type="text/javascript"></script>
 </head>
+     <style>
+         body{
+              background-image:linear-gradient(to top, #30cfd0 0%, #330867 100%);
+         }
+     </style>
 <body>
     <div class="loginbox">
         <img src="user.jpeg" alt="Alt txt" class="user" />

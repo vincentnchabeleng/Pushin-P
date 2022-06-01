@@ -13,7 +13,7 @@
 <body>
     <form id="form1" runat="server">
         <div class="container">
-            <nav>
+            <nav=>
                 
                 <ul>
                     <li><a href="#" class="logo">
@@ -31,13 +31,19 @@
                           <asp:Button Text="SchoolEvent" CssClass="buttons" runat="server"  />
                       </div>
                       <div class="buttons">
+                          <asp:Button Text="Manage HOD" CssClass="buttons" runat="server"  />
+                      </div>
+                      <div class="buttons">
+                          <asp:Button Text="View Report" CssClass="buttons" runat="server"  />
+                      </div>
+                      <div class="buttons">
                           <asp:Button Text="Workshop" CssClass="buttons" runat="server"  />
                       </div>
                       <div class="buttons">
                           <asp:Button Text="Logout" CssClass="buttons" runat="server" OnClick="btnLogout_Click" />
                       </div>
                   </div> 
-            </nav>
+            </nav=>
                <section class="main">
                 <div class="searchbox">
                     <form action="">

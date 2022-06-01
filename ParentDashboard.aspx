@@ -32,6 +32,8 @@
         <asp:ImageButton ID="ImageButton4" runat="server" Height="138px" ImageUrl="~/Images/upload proof.png" Width="172px" OnClientClick="return confirm('You are about to submit this page')" />
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         <asp:ImageButton ID="ImageButton5" runat="server" Height="138px" ImageUrl="~/Images/assessment guide.png" Width="172px" OnClientClick="return confirm('You are about to submit this page')" />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <asp:Button ID="btnLogOut" runat="server" OnClick="btnLogOut_Click" Text="LogOut" />
         <br />
 &nbsp;
         <asp:LinkButton ID="LinkButton4" runat="server" OnClientClick="return confirm('You are about to submit this page')">Upload Proof of Payment</asp:LinkButton>

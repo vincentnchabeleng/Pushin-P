@@ -13,7 +13,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>Pushin_P</RootNamespace>
     <AssemblyName>Pushin P</AssemblyName>
-    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <UseIISExpress>true</UseIISExpress>
     <Use64BitIISExpress />
     <IISExpressSSLPort>44367</IISExpressSSLPort>
@@ -71,6 +71,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="AddRegister.aspx" />
+    <Content Include="HodDashboard.aspx" />
     <Content Include="Images\assessment guide.png" />
     <Content Include="Images\feedback.png" />
     <Content Include="Images\upload proof.png" />
@@ -97,6 +98,13 @@
     </Compile>
     <Compile Include="AddRegister.aspx.designer.cs">
       <DependentUpon>AddRegister.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HodDashboard.aspx.cs">
+      <DependentUpon>HodDashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HodDashboard.aspx.designer.cs">
+      <DependentUpon>HodDashboard.aspx</DependentUpon>
     </Compile>
     <Compile Include="LearnerAppointments.aspx.cs">
       <DependentUpon>LearnerAppointments.aspx</DependentUpon>

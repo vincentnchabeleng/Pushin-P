@@ -33,5 +33,10 @@ namespace Pushin_P
         {
             Response.Redirect("learnerDetails.aspx");
         }
+
+        protected void btnLogOut_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("Login.aspx");
+        }
     }
 }

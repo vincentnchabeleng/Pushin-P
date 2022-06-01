@@ -9,11 +9,10 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            <p style="margin-left: 440px">
-            <strong align="center">Learner Derails<br />
-            </strong>
+            <h1 align="center">
+                <strong> Learner Details</strong>
+            </h1>
             <br />
-            </p>
             <table style="width:320px" align="center">
           <tr>
               <td>Learner's Name</td>
@@ -45,7 +44,7 @@
               <td></td>
               <td>
                   <asp:Button ID="btnGetReport" runat="server" Text="Get Report" />&nbsp;&nbsp;&nbsp;&nbsp;
-                  <asp:Button ID="btnDashboard" runat="server" Text="Dahboard" />
+                  <asp:Button ID="btnDashboard" runat="server" Text="Dahboard" OnClick="btnDashboard_Click" />
                      </td>
           </tr>
  

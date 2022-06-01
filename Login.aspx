@@ -25,6 +25,7 @@
             <asp:TextBox ID="txtPassword" runat="server" CssClass="txtPassword" placeholder="Enter Password"  input type="password" /><br />
             <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" ErrorMessage="Password is required" ControlToValidate="txtPassword" ForeColor="Red"></asp:RequiredFieldValidator><br />
             <asp:Button Text="Sign In" CssClass="btnSubmit" runat="server" OnClick="Unnamed5_Click" />
+            <a href ="AddRegister.aspx">Not Registered?Click Here!!</a>
             <asp:Literal ID="LitMsg" runat="server"/>
            
         </form>

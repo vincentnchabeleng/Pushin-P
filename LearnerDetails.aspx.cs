@@ -13,5 +13,10 @@ namespace Pushin_P
         {
 
         }
+
+        protected void btnDashboard_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("ParentDashboard.aspx");
+        }
     }
 }

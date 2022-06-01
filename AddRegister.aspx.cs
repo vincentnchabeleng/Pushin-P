@@ -4,8 +4,9 @@ using System.Linq;
 using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
-using DAL;
-using BLL;
+using System.Data;
+using System.Data.SqlClient;
+using System.Configuration;
 
 namespace Pushin_P
 {
@@ -13,32 +14,32 @@ namespace Pushin_P
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-
+              
         }
 
-        protected void btnNo_Click(object sender, EventArgs e)
+        protected void btnRegiister_Click(object sender, EventArgs e)
+        {
+            //string mainconn = ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
+            SqlConnection con = new SqlConnection("Data Source=SICT-SQL.mandela.ac.za;Initial Catalog=GRP18-Fringe;User ID=GRP18;Password=grp18-soit2022;Integrated Security=false;");
+             con.Open();
+            SqlCommand cmd = new SqlCommand("Insert intp tblRegister" + "(Name,Surname,IDNumber,EmailAddress,Gender,ResidentialAddress,PhoneNumber,Password,UserRole) values (@Name,@Surname,@IDNumber,@EmailAddress,@Gender,@ResidentialAddress,@PhoneNumber,@Password,@UserRole)",con);
+            cmd.Parameters.AddWithValue("@Name", txtName.Text);
+            cmd.Parameters.AddWithValue("@Surname", txtSurname.Text);
+            cmd.Parameters.AddWithValue("@IDNumber", txtIDNumber.Text);
+            cmd.Parameters.AddWithValue("@EmailAddress", txtEmailAddress.Text);
+            cmd.Parameters.AddWithValue("@Gender", txtGender.Text);
+            cmd.Parameters.AddWithValue("@ResidentialAddress", txtResidentialAddress.Text);
+            cmd.Parameters.AddWithValue("@PhoneNumber",txtPhoneNumber.Text);
+            cmd.Parameters.AddWithValue("@Password", txtPassword.Text);
+            cmd.Parameters.AddWithValue("@RoleDescription", txtRoleDescription.Text);
+            cmd.ExecuteNonQuery();
+            con.Close();
+            lblResult.Text= "Registered Successfully!";
+        }
+
+        protected void btnCancel_Click(object sender, EventArgs e)
         {
             Response.Redirect("Register.aspx");
-        }
-
-        protected void btnYes_Click(object sender, EventArgs e)
-        {
-           /* Register register = new Register();
-            register.Name = txtName.Text;
-            register.Surname = txtName.Text;
-            register.IDNumber = txtIDNumber.Text;
-            register.EmailAddress = txtEmailAddress.Text;
-            register.Gender = txtGender.Text;
-            register.ResidentialAddress = txtResidentialAddress.Text;
-            register.PhoneNumber = txtPhoneNumber.Text;
-            register.Password = txtPhoneNumber.Text;
-            register.UserRole = txtUserRole.Text;
-
-            RegisterHandler handler = new RegisterHandler();
-            if (handler.AddNewRegister(register) == true)
-            {
-                Response.Redirect("Register.aspx");
-            }*/
         }
     }
 }

@@ -33,15 +33,6 @@ namespace Pushin_P
         protected global::System.Web.UI.WebControls.GridView gvRegisterData;
 
         /// <summary>
-        /// btnAddRegister control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnAddRegister;
-
-        /// <summary>
         /// btnLogin control.
         /// </summary>
         /// <remarks>
@@ -49,14 +40,5 @@ namespace Pushin_P
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Button btnLogin;
-
-        /// <summary>
-        /// lblResuls control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblResuls;
     }
 }

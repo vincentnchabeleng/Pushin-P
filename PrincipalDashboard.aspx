@@ -5,17 +5,10 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
     <title></title>
-    <link href="PrincipalStyle.css" rel="stylesheet" />
-    <link rel="preconnect" href="https://fonts.googleapics.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com"crossorigin />
-    <link href="https://fonts.googleapics.com/css2?family=M+PLUS+Rounded+1c:weght@300&family=Raleway:wght@200&family=Roboto:wght@100&display=swap" rel="stylesheet">"
 </head>
 <body>
     <form id="form1" runat="server">
-        <div class="container">
-            <nav=>
-                
-                <ul>
+        <ul>
                     <li><a href="#" class="logo">
                         <img src="logo.jpeg" alt="" />
                         <span class="nav-item">Pushin P</span>
@@ -43,7 +36,8 @@
                           <asp:Button Text="Logout" CssClass="buttons" runat="server" OnClick="btnLogout_Click" />
                       </div>
                   </div> 
-            </nav=>
+            </div>
+
                <section class="main">
                 <div class="searchbox">
                     <form action="">
@@ -87,10 +81,6 @@
                 <div class="grid">
 
                 </div>
-  
-     
- 
+    </form>
 </body>
 </html>
-
-      

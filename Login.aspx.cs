@@ -40,20 +40,20 @@ namespace Pushin_P
                         {
                             User = dt.Rows[i]["UserName"].ToString();
                             Password = dt.Rows[i]["UserPassword"].ToString();
-                            RoleDescription = dt.Rows[i]["RoleDescription"].ToString();
+                            RoleDescription = dt.Rows[i]["RoleID"].ToString();
 
                             if(User== txtEmail.Text && Password == txtPassword.Text)
                             {
                                 Session["UserName"] = User;
-                                if (dt.Rows[i]["RoleDescription"].ToString() == "1")
+                                if (dt.Rows[i]["RoleID"].ToString() == "1")
                                     Response.Redirect("LearnerDashboard.aspx");
-                                else if (dt.Rows[i]["RoleDescription"].ToString() == "2")
+                                else if (dt.Rows[i]["RoleID"].ToString() == "2")
                                     Response.Redirect("TeacherDashboard.aspx");
-                                else if (dt.Rows[i]["RoleDescription"].ToString() == "3")
+                                else if (dt.Rows[i]["RoleID"].ToString() == "3")
                                     Response.Redirect("HODDashboard.aspx");
-                                else if (dt.Rows[i]["RoleDescription"].ToString() == "4")
+                                else if (dt.Rows[i]["RoleID"].ToString() == "4")
                                     Response.Redirect("PrincipalDashboard.aspx");
-                                else if (dt.Rows[i]["RoleDescription"].ToString() == "5")
+                                else if (dt.Rows[i]["RoleID"].ToString() == "5")
                                     Response.Redirect("ParentDashboard.aspx");
                                 else
                                 {

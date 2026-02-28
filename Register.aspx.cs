@@ -33,6 +33,7 @@ namespace Pushin_P
                 {
                     gvRegisterData.DataSource = dr;
                     gvRegisterData.DataBind();
+                    
                 }
             }
 

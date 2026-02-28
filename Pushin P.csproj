@@ -102,6 +102,12 @@
     <Compile Include="AddRegister.aspx.designer.cs">
       <DependentUpon>AddRegister.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Assessments.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Assessments.aspx.designer.cs">
+      <DependentUpon>Assessments.aspx.cs</DependentUpon>
+    </Compile>
     <Compile Include="HodDashboard.aspx.cs">
       <DependentUpon>HodDashboard.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
